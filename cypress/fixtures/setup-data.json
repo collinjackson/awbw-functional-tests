@@ -8,5 +8,6 @@
   "MissileAirMapId": "190736",
   "MissileRachelMapId": "190737",
   "MissileSturmMapId": "190738",
-  "MissileFloorMapId": "190739"
+  "MissileFloorMapId": "190739",
+  "MdTankNoAmmoMapId": "191421"
 }
